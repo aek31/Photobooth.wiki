@@ -74,6 +74,7 @@ pi@raspberrypi ~/wittyPi $ sudo ./wittyPi.sh
 * Pour que le programme puisse enregistrer sur votre clé USB il faut qu'elle soit au format EXT4
 * Mettre le tutoriel pour formater la clé USB en ext4
 * Mettre aussi le tutorial qui permet de lire une clé USB en ext4  sous Windows
+* Branchez une clé USB au Raspberry Pi
 
 
 ### 7. Logiciel photobooth.py : 
@@ -91,13 +92,8 @@ text = "Chic Guinguette Chic - 30 ans"
 ```
 * Remplacez "Chic Guinguette Chic -  30 ans" par le texte que vous voulez, par exemple "Mariage Clémentine et Patrick"
 
-_______
+* Pour adapter votre clé USB veuillez trouver les deux parties suivantes
 
-
-_______
-8. Adaptez photobooth.py à votre clé USB
-* Branchez une clé USB au Raspberry Pi
-* Dans le code de photobooth.py trouvez les deux parties suivantes :
 ```
 # enregistrement de l'image
 camera.capture(os.path.join('/media/pi/cle_photos/Photobooth/',variable))
