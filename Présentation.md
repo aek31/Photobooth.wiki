@@ -4,12 +4,15 @@
 
 
 Vous voulez faire votre propre photobooth, ce wiki est fait pour vous !
-
-Ma Méthode  :    
-1° sur un table faire toute fonctionner    
-2° fabriquer la boîte du photobooth
-3° tout intégrer
-
+### Ma méthode étape par étape 
+------
+| Ma méthode pour réaliser votre photobooth étape par étape  |     
+| :-------------------------------------  |  
+| 1- Rassembler tout le matériel numérique (raspberry, écran de PC, carte wiring Pi, ...)     |
+| 2- Faire fonctionner tout ce matériel numérique sur table     |
+| 4- Sur une table faire fonctionner l'éclairage et voir le résultat en mettant la caméra et le plexiglas par desssus      |
+| 5- Fabriquer la boîte et découper le pléxiglas      |
+| 6- Intégrer le numérique dans la boîte      |
 
 
 A savoir sur ce photobooth : 
@@ -21,5 +24,24 @@ A savoir sur ce photobooth :
 * Fonctionne dans une pièce très sombre comme une salle de danse, pas besoin d'éclairage externe    
 * Personnalisation du texte affiché quand la photo est prise (ex : Chic Guinguette Chic -  30 ans), ce texte ne sera pas visible dans les photos finales    
 
+
+
+
+
+
+
+
+
+
+| Titre 1       |     Titre 2     |        Titre 3 |
+| :------------ | :-------------: | -------------: |
+| Colonne       |     Colonne     |        Colonne |
+| Alignée à     |   Alignée au    |      Alignée à |
+| Gauche        |     Centre      |         Droite |
+
+
+```
+Give the example
+```
 
 
