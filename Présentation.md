@@ -23,7 +23,7 @@ Voici des photos prises lors de deux mariages et un anniversaire avec le photobo
 
 
 
-3. Mes conseils 
+### 3. Mes conseils 
 
 * Attention au choix de l'écran. Plus l'écran sera grand et lourd plus votre photobooth sera lourd et imposant afin de maintenir l'écran.
 
