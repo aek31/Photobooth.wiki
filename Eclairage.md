@@ -1,6 +1,3 @@
-### Eclairage
-
-
 * Trois bandeaux à led en forme de "U"  fixés sur une planche
 * Un plexiglas découpé en forme de "U" pour atténuer la lumière des leds
 * La planche avec les bandeaux à leds 20 cm derrère le plexiglas (trop proche ca aveugle, trop loin ca n'éclaire pas assez)
