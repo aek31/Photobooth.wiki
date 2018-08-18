@@ -29,7 +29,7 @@ Voici des photos prises lors de deux mariages et un anniversaire avec le photobo
 
 * pour aller au bout de votre photobooth je vous conseille de procéder de la façon suivante : 
 
-
+| Titre 1       |
 | :------------ | 
 | 1- Rassembler tout le matériel numérique (raspberry, écran de PC, carte wiring Pi, ...)     |
 | 2- Faire fonctionner tout ce matériel numérique sur table     |
