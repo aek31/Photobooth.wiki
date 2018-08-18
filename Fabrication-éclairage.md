@@ -10,14 +10,18 @@
 
 
 
-Bandeau à leds            |   Plexiglas découpé et fixé par des vis
+Bandeau à leds            | Surrélévation bandeau et fixation
 :-------------------------:|:-------------------------:
-<img src="https://github.com/aek31/Photobooth/blob/master/Photos/bandeau_leds.jpg" alt="drawing" height="250px"/> |          <img src="https://github.com/aek31/Photobooth/blob/master/Photos/plexi.jpg" alt="drawing" height="250px"/>
+<img src="https://github.com/aek31/Photobooth/blob/master/Photos/bandeau_leds.jpg" alt="drawing" height="250px"/> |          <img src="https://github.com/aek31/Photobooth/blob/master/Photos/bandeau_leds2.jpg" alt="drawing" height="250px"/>
+
+Plexiglas découpé et fixé par des vis           |   Bandeau à l'intérieur du photobooth
+:-------------------------:|:-------------------------:
+<img src="https://github.com/aek31/Photobooth/blob/master/Photos/plexi.jpg" alt="drawing" height="250px"/> |          <img src="https://github.com/aek31/Photobooth/blob/master/Photos/eclairage_dedans.JPG" alt="drawing" height="250px"/>
 
 
-Bandeau à l'intérieur du photobooth           |    
-:-------------------------:|
-<img src="https://github.com/aek31/Photobooth/blob/master/Photos/eclairage_dedans.JPG" alt="drawing" height="250px"/> 
+
+
+
 
 
 
