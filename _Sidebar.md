@@ -1,4 +1,9 @@
 [Présentation](https://github.com/aek31/Photobooth/wiki/Pr%C3%A9sentation)
+1. Caractéristiques
+1. Photos prises
+1. Mes conseils
+
+
 
 [Numérique](https://github.com/aek31/Photobooth/wiki/Num%C3%A9rique)
 1. Eléments nécessaires
