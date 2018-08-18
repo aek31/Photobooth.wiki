@@ -30,13 +30,16 @@ sudo apt-get upgrade
 * Clipsé le connecteur du Raspberry
 * Suivre le tutorial suivant pour tester que votre caméra fonctionne bien : https://projects.raspberrypi.org/en/projects/getting-started-with-picamera/4 
 ##### A ce stade vous avez une caméra qui fonctionne, vous êtes prêt à transformer votre raspberry en photobooth !
-_______
-3. Câbler un bouton poussoir au raspberry Pi :
-* relier les deux broches d'un bouton poussoir aux broches suivantes du raspberry : GPIO17 (broche 11) et GND (broche 6)
-_______
-ATTENTION : est-ce qu'il faut télécharger le programme sous github pour être sur de toujours l'avoir ?
 
-4. Installer la carte Witty Pi
+
+
+### 4. Bouton poussoir
+* relier les deux broches d'un bouton poussoir aux broches suivantes du raspberry : GPIO17 (broche 11) et GND (broche 6)
+* Mettre une photo
+
+
+
+### 5. Carte Witty Pi
 * plugger la carte Witty Pi sur la carte Raspberry Pi
 * mettre la pile CR2032 sur la carte Witty Pi
 * laisser tous les cavaliers dans la position d'origine
