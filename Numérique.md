@@ -1,13 +1,11 @@
 ### 1. Eléments nécessaires
 
-
-* Raspberry Pi avec carte SD 16Go  : Contient le logiciel photobooth.py
-* Pi Camera avec rallonge 1 mètre : filme et prend les photos, rallonge nécessaire car le câble d'origine ne fait que 10 cm     
-* Carte Wiring Pi : Eteindre proprement le raspberry après l'appui sur le bouton poussoir et sauvegarder l'heure et la date quand le raspberry est hors tension grâce à sa pile (intérêt : dater les photos)           
-* Ecran de PC (Dell + réf) : afficher la scène et voir la photo prise pendant quelques secondes          
-* Gros bouton rouge : Un appui est le décompte commence            
-* Clé USB  32Go (format Ext4) : Les photos sont stockées sur une clé USB (attention : il faudra un ordinateur sous linux pour pouvoir les lire)     
-* Ordinateur sous linux :Nécessaire pour pouvoir lire les photos de la clé USB avec toutes les photos. Si vous n'en avez pas vous pouvez acheter un second raspberry pi   
+* Raspberry Pi avec carte SD 
+* Pi Camera avec rallonge de 1 mètre 
+* Carte Wiring Pi : ses deux rôles sont d'éteindre proprement le raspberry après l'appui sur le bouton poussoir et de sauvegarder l'heure et la date quand le raspberry est hors tension pour dater les photos           
+* Ecran de PC         
+* Bouton poussoir         
+* Clé USB  (format Ext4) : Les photos sont stockées sur une clé USB (attention : il faudra un ordinateur sous linux pour pouvoir les lire)     
 
 
 Méthode  :    
