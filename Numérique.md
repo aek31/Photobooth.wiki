@@ -79,10 +79,7 @@ pi@raspberrypi $ nano photobooth.py
 > Faites un Ctrl+Shift⨥V dans le terminal => le code est copié
 > Faite un Ctrl+X puis tapez sur "O" ou "Y" => votre fichier est crée
 ```
-
-_______
-6. Modifier le texe au moment de la prise de la photo
-* Dans le code de photobooth.py trouvez la partie suivante :
+* Pour modifier le texe au moment de la prise de la photo trouvez la partie suivante :
 ```
 #OVERLAY CAPTIONS AS TEXT
 text = "Chic Guinguette Chic - 30 ans"
