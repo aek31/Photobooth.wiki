@@ -7,7 +7,11 @@
 * Bouton poussoir         
 * Clé USB  (format Ext4) : Les photos sont stockées sur une clé USB (attention : il faudra un ordinateur sous linux pour pouvoir les lire)     
 
-______
+
+***
+_____
+
+
 ### 2. Installation du Raspberry Pi
 * Télécharger Raspbian (système d'explitation du Raspberry Pi) sur votre PC : https://www.raspberrypi.org/downloads/raspbian/
 * Copiez Raspbian sur une carte SD (attention, choisissez la procédure adaptée à votre système d'exploitation) : https://www.raspberrypi.org/documentation/installation/installing-images/README.md
