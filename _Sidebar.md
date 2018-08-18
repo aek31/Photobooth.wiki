@@ -10,10 +10,11 @@
 1. Logiciel Photobooth.py
 1. Autostart
 
+[Câblage électrique](https://github.com/aek31/Photobooth/wiki/C%C3%A2blage-%C3%A9lectrique)
+
 [Eclairage](https://github.com/aek31/Photobooth/wiki/Eclairage)
 
 [Boîte](https://github.com/aek31/Photobooth/wiki/M%C3%A9canique)
 
-[Câblage électrique](https://github.com/aek31/Photobooth/wiki/C%C3%A2blage-%C3%A9lectrique)
-1. 230V
-1. 5V et 12V
+
+
