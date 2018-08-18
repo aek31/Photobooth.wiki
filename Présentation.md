@@ -4,8 +4,8 @@
 
 
 Vous voulez faire votre propre photobooth, ce wiki est fait pour vous !
-### Ma méthode étape par étape 
-------
+
+
 | Ma méthode pour réaliser votre photobooth étape par étape  |     
 | :-------------------------------------  |  
 | 1- Rassembler tout le matériel numérique (raspberry, écran de PC, carte wiring Pi, ...)     |
