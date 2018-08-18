@@ -1,10 +1,7 @@
-**Général**
-
-
 [Home](https://github.com/aek31/Photobooth/wiki)
 
 
-**Tutoriel**
+[Présentation](jkjlkl)
 
 
 [Numérique](https://github.com/aek31/Photobooth/wiki/Num%C3%A9rique)
