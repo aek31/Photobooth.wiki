@@ -7,7 +7,7 @@
 * Bouton poussoir         
 * Clé USB  (format Ext4) : Les photos sont stockées sur une clé USB (attention : il faudra un ordinateur sous linux pour pouvoir les lire)   
 
-**Une liste détaillée du matériel de mon photobooth se trouve** [ici](https://github.com/aek31/Photobooth/blob/master/Liste%20Mat%C3%A9riel.md). Vous pouvez vous en inspiré :-)
+**Une liste détaillée du matériel de mon photobooth se trouve** [ici](https://github.com/aek31/Photobooth/blob/master/Liste%20Mat%C3%A9riel.md)**. Vous pouvez vous en inspirer :-)**
 
 
 
