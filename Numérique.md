@@ -5,7 +5,8 @@
 * Carte Wiring Pi : ses deux rôles sont d'éteindre proprement le raspberry après l'appui sur le bouton poussoir et de sauvegarder l'heure et la date quand le raspberry est hors tension pour dater les photos           
 * Ecran de PC         
 * Bouton poussoir         
-* Clé USB  (format Ext4) : Les photos sont stockées sur une clé USB (attention : il faudra un ordinateur sous linux pour pouvoir les lire)     
+* Clé USB  (format Ext4) : Les photos sont stockées sur une clé USB (attention : il faudra un ordinateur sous linux pour pouvoir les lire)   
+Une liste détaillée du matériel de mon photobooth se trouve [ici](https://github.com/aek31/Photobooth/blob/master/Liste%20Mat%C3%A9riel.md). Vous pouvez vous en inspiré :-)
 
 
 
