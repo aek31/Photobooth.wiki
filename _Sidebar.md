@@ -1,5 +1,6 @@
-**Wiki Photobooth**
+**Général**
 
+**Tutoriel**
 [Home](https://github.com/aek31/Photobooth/wiki)
 
 [Numérique](https://github.com/aek31/Photobooth/wiki/Num%C3%A9rique)
@@ -9,8 +10,6 @@
 1. Carte Witty Pi
 1. Logiciel Photobooth.py
 1. Autostart
-
-
 
 [Eclairage](https://github.com/aek31/Photobooth/wiki/Eclairage)
 
