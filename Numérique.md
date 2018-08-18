@@ -8,8 +8,6 @@
 * Clé USB  (format Ext4) : Les photos sont stockées sur une clé USB (attention : il faudra un ordinateur sous linux pour pouvoir les lire)     
 
 
-***
-_____
 
 
 ### 2. Installation du Raspberry Pi
