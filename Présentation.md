@@ -47,17 +47,3 @@ Voici des photos prises lors de deux mariages et un anniversaire avec le photobo
 
 
 
-
-
-| Titre 1       |     Titre 2     |        Titre 3 |
-| :------------ | :-------------: | -------------: |
-| Colonne       |     Colonne     |        Colonne |
-| Alignée à     |   Alignée au    |      Alignée à |
-| Gauche        |     Centre      |         Droite |
-
-
-```
-Give the example
-```
-
-
