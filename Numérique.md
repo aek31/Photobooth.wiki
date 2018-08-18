@@ -1,6 +1,6 @@
 ### 1. Eléments nécessaires
 
-* Raspberry Pi avec carte SD 
+* Raspberry Pi avec carte SD et alimentation
 * Pi Camera avec rallonge de 1 mètre 
 * Carte Wiring Pi : ses deux rôles sont d'éteindre proprement le raspberry après l'appui sur le bouton poussoir et de sauvegarder l'heure et la date quand le raspberry est hors tension pour dater les photos           
 * Ecran de PC         
