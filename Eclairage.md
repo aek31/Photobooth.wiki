@@ -3,7 +3,9 @@
 * La planche avec les bandeaux à leds 20 cm derrère le plexiglas (trop proche ca aveugle, trop loin ca n'éclaire pas assez)
 * Outils utilisés : dremmel avec type de lame pour découpe du plexiglas
 
+
 **Des photos visibles même dans une salle très sombre (par exemple une salle de danse) **
+
 
 
 Bandeau à leds            |   Plexiglas découpé et fixé par des vis
