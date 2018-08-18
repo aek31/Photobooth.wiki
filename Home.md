@@ -1,5 +1,6 @@
 Wiki du photobooth
 
+Dire que les photos en plus grands sont disponibles ici, à mettre dans toutes les pages
 
 A vérifier :
 * witty pi 2 indique broche 11 utilisée, et le programmme aussi avec le raspberry, normal ? Modifier le schéma électrique et le tutorial partie numérique en conséquence
