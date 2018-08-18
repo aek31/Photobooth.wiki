@@ -8,10 +8,6 @@
 * Clé USB  (format Ext4) : Les photos sont stockées sur une clé USB (attention : il faudra un ordinateur sous linux pour pouvoir les lire)     
 
 
-Méthode  :    
-1° sur un table faire toute fonctionner    
-2° fabriquer la boîte du photobooth
-3° tout intégrer
 
 
 
