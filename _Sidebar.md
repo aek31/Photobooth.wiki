@@ -14,4 +14,6 @@
 
 [Boîte](https://github.com/aek31/Photobooth/wiki/M%C3%A9canique)
 
-[Câblage](https://github.com/aek31/Photobooth/wiki/C%C3%A2blage-%C3%A9lectrique)
+[Câblage électrique](https://github.com/aek31/Photobooth/wiki/C%C3%A2blage-%C3%A9lectrique)
+1. 230V
+1. 5V et 12V
