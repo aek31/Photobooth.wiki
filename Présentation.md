@@ -5,6 +5,12 @@
 
 Vous voulez faire votre propre photobooth, ce wiki est fait pour vous !
 
+Ma Méthode  :    
+1° sur un table faire toute fonctionner    
+2° fabriquer la boîte du photobooth
+3° tout intégrer
+
+
 
 A savoir sur ce photobooth : 
 
