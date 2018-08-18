@@ -1,6 +1,6 @@
-<img src="https://github.com/aek31/Photobooth/blob/master/Photos/photo1.jpg" alt="drawing" height="300px"/> 
-<img src="https://github.com/aek31/Photobooth/blob/master/Photos/photo2.jpg" alt="drawing" height="300px"/> 
-<img src="https://github.com/aek31/Photobooth/blob/master/Photos/photo3.jpg" alt="drawing" height="300px"/> 
+<img src="https://github.com/aek31/Photobooth/blob/master/Photos/photo1.jpg" alt="drawing" height="250px"/> 
+<img src="https://github.com/aek31/Photobooth/blob/master/Photos/photo2.jpg" alt="drawing" height="250px"/> 
+<img src="https://github.com/aek31/Photobooth/blob/master/Photos/photo3.jpg" alt="drawing" height="250px"/> 
 
 
 
