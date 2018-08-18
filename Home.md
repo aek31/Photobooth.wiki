@@ -25,8 +25,7 @@ A vérifier :
 
 * version raspbian, linux, python, bibliothèques codes, witty py soft
 
-* Mettre lien vers le photobooth.py (explication du code ou tout dans les commentaires ?)
-
+* Mettre lien vers le photobooth.py + **améliorer les commentaires du code (notamment clé USB, texte à afficher, ...)**
 * dire de ne pas utiliser le même écran car on ne voit pas bien sur les côtés 
 
 * IMPORTANT :dire qu'il faudra un ordinateur sous linux pour lire les photos stockées sur la clé USB
