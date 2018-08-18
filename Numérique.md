@@ -110,8 +110,7 @@ img = pygame.image.load(os.path.join('/media/pi/cle_photos/Photobooth/',variable
 * si ca sert mettre l'epxlication et copier l'écran noir du raspberry dans le github dans Photos
 
 
-10. Tester le programme photobooth.py 
-* Dans un terminal tapez :
+* Pour tester le programme photobooth.py dans un terminal tapez :
 ```
  pi@raspberrypi $ cd ~
  pi@raspberrypi ~ $ sudo python photobooth.py
@@ -119,7 +118,7 @@ img = pygame.image.load(os.path.join('/media/pi/cle_photos/Photobooth/',variable
  * Normalement tout fonctionne :-)
 
 _______
-11. Lancer le logciciel à chaque démarrage
+8. Autostart
 * Ouvrir un terminal pour créer le fichier suivant :
 ```
 pi@raspberrypi ~ $ sudo nano /etc/xdg/autostart/autostart_photobooth.desktop
