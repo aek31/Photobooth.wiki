@@ -17,7 +17,7 @@
 
 [Câblage électrique](https://github.com/aek31/Photobooth/wiki/C%C3%A2blage-%C3%A9lectrique)
 
-[Eclairage](https://github.com/aek31/Photobooth/wiki/Eclairage)
+[Fabrication Eclairage](https://github.com/aek31/Photobooth/wiki/Fabrication-%C3%A9clairage)
 
 [Fabrication boîte](https://github.com/aek31/Photobooth/wiki/Fabrication-boîte)
 
