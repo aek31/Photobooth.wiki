@@ -6,8 +6,8 @@
 1. Pi Camera
 1. Bouton poussoir
 1. Carte Witty Pi
-1. Logiciel Photobooth.py
 1. Clé USB
+1. Logiciel Photobooth.py
 1. Autostart
 
 [Eclairage](https://github.com/aek31/Photobooth/wiki/Eclairage)
