@@ -3,12 +3,12 @@
 [Home](https://github.com/aek31/Photobooth/wiki)
 
 [Numérique](https://github.com/aek31/Photobooth/wiki/Num%C3%A9rique)
-Installation Raspberry Pi
-Pi Camera
-Bouton poussoir
-Carte Witty Pi
-Logiciel Photobooth.py
-Autostart
+1. Installation Raspberry Pi
+1. Pi Camera
+1. Bouton poussoir
+1. Carte Witty Pi
+1. Logiciel Photobooth.py
+1. Autostart
 
 
 
