@@ -1,8 +1,4 @@
-[Home](https://github.com/aek31/Photobooth/wiki)
-
-
 [Présentation](https://github.com/aek31/Photobooth/wiki/Pr%C3%A9sentation)
-
 
 [Numérique](https://github.com/aek31/Photobooth/wiki/Num%C3%A9rique)
 1. Installation Raspberry Pi
