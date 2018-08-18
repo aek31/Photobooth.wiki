@@ -22,8 +22,8 @@
 sudo apt-get install
 sudo apt-get upgrade
 ```
-_______
- 2. Faire fonctionner la pi Camera avec sa ralonge : 
+
+### 3. Pi Camera
 * Déclipseer vers le haut le conecteur de la pi Camera pour enlevé le câble d'origine
 * Inséré le nouveau câble de 1 mètre puis clipsé vers le bas le connecteur de la pi Camera pour fixer le câble
 * Déclipsé le connecteur du raspberry pi puis insérer le câble de la pi Camera
