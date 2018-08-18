@@ -1,8 +1,11 @@
 **Général**
 
-**Tutoriel**
 
 [Home](https://github.com/aek31/Photobooth/wiki)
+
+
+**Tutoriel**
+
 
 [Numérique](https://github.com/aek31/Photobooth/wiki/Num%C3%A9rique)
 1. Installation Raspberry Pi
