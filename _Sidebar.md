@@ -2,8 +2,13 @@
 
 [Home](https://github.com/aek31/Photobooth/wiki)
 
-[Installation Raspberry Pi et logiciel](https://github.com/aek31/Photobooth/wiki/Num%C3%A9rique)
-* Installation du Raspberry Pi
+[Numérique](https://github.com/aek31/Photobooth/wiki/Num%C3%A9rique)
+Installation Raspberry Pi
+Pi Camera
+Bouton poussoir
+Carte Witty Pi
+Logiciel Photobooth.py
+Autostart
 
 
 
