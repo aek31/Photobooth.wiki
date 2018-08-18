@@ -4,7 +4,7 @@
 * Outils utilisés : dremmel avec type de lame pour découpe du plexiglas
 
 
-**Des photos visibles même dans une salle très sombre (par exemple une salle de danse) **
+**Des photos visibles même dans une salle très sombre (par exemple une salle de danse)**
 
 
 
