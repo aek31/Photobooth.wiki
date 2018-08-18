@@ -70,8 +70,9 @@ pi@raspberrypi ~/wittyPi $ sudo ./wittyPi.sh
 * Désormais vous allumerez votre raspbeery à l'aide de ce bouton
 
 
-_______
-5. Copiez logiciel photobooth.py :
+
+### 6. Logiciel photobooth.py :
+* Le code photobooth.py se trouve [ici](https://github.com/aek31/Photobooth/blob/master/photobooth.py)
 * Python, PiCamera, Pygame et Gpiozero : bibliothèques déjà installées dans raspbian 
 * Dans Github cliquez sur photobooth.py puiss faite un copier-coller de toute le code
 * On va créer le fichier photobooth.py sur votre raspberry avec l'éditeur de texte nano, ouvrez un terminal 
