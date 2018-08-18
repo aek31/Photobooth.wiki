@@ -105,12 +105,11 @@ img = pygame.image.load(os.path.join('/media/pi/cle_photos/Photobooth/',variable
 
 * Remplacez dans ces deux parties '/media/pi/cle_photos/Photobooth/' par le chemin du répertoire de votre clé USB où vous souhaitez enregistrer vos photos
 
-_______
-9. Ecran noir
+* Ecran noir
 * enlever l'écran noir.jpg du code et voir le résultat pour ensuite expliquer à quoi ca sert, si ca ne sert à rien alors l'enlever du code et ne pas en parler 
 * si ca sert mettre l'epxlication et copier l'écran noir du raspberry dans le github dans Photos
 
-_______
+
 10. Tester le programme photobooth.py 
 * Dans un terminal tapez :
 ```
