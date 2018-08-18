@@ -1,4 +1,4 @@
-1. ### Eléments nécessaires
+### 1. Eléments nécessaires
 
 * Raspberry Pi avec carte SD 
 * Pi Camera avec rallonge de 1 mètre 
@@ -8,7 +8,7 @@
 * Clé USB  (format Ext4) : Les photos sont stockées sur une clé USB (attention : il faudra un ordinateur sous linux pour pouvoir les lire)     
 
 ______
-1. ### Installation du Raspberry Pi
+### 1. Installation du Raspberry Pi
 * Télécharger Raspbian (système d'explitation du Raspberry Pi) sur votre PC : https://www.raspberrypi.org/downloads/raspbian/
 * Copiez Raspbian sur une carte SD (attention, choisissez la procédure adaptée à votre système d'exploitation) : https://www.raspberrypi.org/documentation/installation/installing-images/README.md
 * Mettre la carte SD dans le raspberry PI et relier l'écran par le câble HDMI au raspberry
