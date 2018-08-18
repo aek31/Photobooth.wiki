@@ -1,4 +1,6 @@
-**1. Installation du Raspberry Pi**
+**Wiki Photobooth**
+
+* [Home](https://github.com/aek31/Photobooth/wiki)
 
 
-**2. Faire fonctionner la pi Camera avec sa ralonge**
+**Tutorial d'installation
