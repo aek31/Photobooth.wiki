@@ -14,7 +14,7 @@
 
 [Eclairage](https://github.com/aek31/Photobooth/wiki/Eclairage)
 
-[Fabrication boîte](https://github.com/aek31/Photobooth/wiki/Fabrication-boite)
+[Fabrication boîte](https://github.com/aek31/Photobooth/wiki/Fabrication-boîte)
 
 
 
