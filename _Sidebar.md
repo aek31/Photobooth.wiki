@@ -1,7 +1,7 @@
 [Présentation](https://github.com/aek31/Photobooth/wiki/Pr%C3%A9sentation)
 1. Caractérrises
 1. Mes conseils
-1. Photos 
+1. Album photos
 
 
 
