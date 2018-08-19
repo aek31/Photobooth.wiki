@@ -1,6 +1,6 @@
 Voici le schéma électrique du photobooth : 
 
-<img src="https://github.com/aek31/Photobooth/blob/master/Ressources/schema_global.png" alt="drawing" height="450px"/> 
+<img src="https://github.com/aek31/Photobooth/blob/master/Ressources/schema_entier.png" alt="drawing" height="450px"/> 
 
 
 
