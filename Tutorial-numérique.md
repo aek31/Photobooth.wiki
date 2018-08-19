@@ -25,7 +25,7 @@ sudo apt-get install
 sudo apt-get upgrade
 ```
 
-### 3. Pi Camera
+### 3. Installation Pi Camera
 * Déclipseer vers le haut le conecteur de la pi Camera pour enlevé le câble d'origine
 * Inséré le nouveau câble de 1 mètre puis clipsé vers le bas le connecteur de la pi Camera pour fixer le câble
 * Déclipsé le connecteur du raspberry pi puis insérer le câble de la pi Camera
@@ -35,13 +35,13 @@ sudo apt-get upgrade
 
 
 
-### 4. Bouton poussoir
+### 4. Câblage bouton poussoir
 * relier les deux broches d'un bouton poussoir aux broches suivantes du raspberry : GPIO17 (broche 11) et GND (broche 6)
 * Mettre une photo
 
 
 
-### 5. Carte Witty Pi
+### 5. Installation carte Witty Pi
 * plugger la carte Witty Pi sur la carte Raspberry Pi
 * mettre la pile CR2032 sur la carte Witty Pi
 * laisser tous les cavaliers dans la position d'origine
@@ -72,7 +72,7 @@ pi@raspberrypi ~/wittyPi $ sudo ./wittyPi.sh
 * Désormais vous allumerez votre raspbeery à l'aide de ce bouton
 
 
-### 6. Clé USB
+### 6. Formatage clé USB
 * Pour que le programme puisse enregistrer sur votre clé USB il faut qu'elle soit au format EXT4
 * Mettre le tutoriel pour formater la clé USB en ext4
 * Mettre aussi le tutorial qui permet de lire une clé USB en ext4  sous Windows
@@ -119,7 +119,7 @@ img = pygame.image.load(os.path.join('/media/pi/cle_photos/Photobooth/',variable
  ```
  * Normalement tout fonctionne :-)
 
-_______
+
 8. Autostart
 * Ouvrir un terminal pour créer le fichier suivant :
 ```
@@ -139,3 +139,8 @@ Name[en_US]= photobooth.py
 ```
 * Enregistrez avec Ctrl+X
 * Eteignez et rallumez le raspberry avec votre bouton, le programme photobooth se lancera automatiquement à chaque démarrage
+
+
+9. Récupération des photos
+* La clé étant en format ext4 il faudra un PC linux pour lire les photos
+* La lecture en ext4 depuis Windows ou Mac n'est pas possible de façon native il faudra d'abord installer un outil adéquat ### (trouver ici un tutorial et le tester)
