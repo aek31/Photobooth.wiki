@@ -1,4 +1,6 @@
-Voir le schéma électrique [ici](https://github.com/aek31/Photobooth/blob/master/schema2.png) 
+Voir le schéma électrique :+1: 
+
+<img src="https://github.com/aek31/Photobooth/blob/master/Ressources/schema1.png" alt="drawing" height="250px"/> 
 
 ### Partie secteur (partie dangereuse !)
 * Mettre photo vue de dessus avec capôt boîte de dérivation ouverte
