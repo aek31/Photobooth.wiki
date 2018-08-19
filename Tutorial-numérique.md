@@ -143,4 +143,4 @@ Name[en_US]= photobooth.py
 
 9. Récupération des photos
 * La clé étant en format ext4 il faudra un PC linux pour lire les photos
-* La lecture en ext4 depuis Windows ou Mac n'est pas possible de façon native il faudra d'abord installer un outil adéquat **(trouver ici un tutorial et le tester et le mettre ici)
+* La lecture en ext4 depuis Windows ou Mac n'est pas possible de façon native il faudra d'abord installer un outil adéquat ** (trouver ici un tutorial et le tester et le mettre ici)
