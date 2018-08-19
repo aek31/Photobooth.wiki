@@ -27,12 +27,11 @@ Vous voulez faire votre propre photobooth, ce wiki est fait pour vous !
 
 * pour aller au bout de votre photobooth je vous conseille de procéder de la façon suivante : 
 
-
-                         1. Rassembler tout le matériel numérique (raspberry, écran de PC, carte wiring Pi, ...)     
-#### 2. Faire fonctionner tout ce matériel numérique sur table     
-#### 3. Sur une table faire fonctionner l'éclairage et voir le résultat en mettant la caméra et le plexiglas non déocupé par desssus     
-#### 4. Fabriquer la boîte et découpez le pléxiglas      
-#### 5. Intégrer le numérique dans la boîte    
+1) Rassembler tout le matériel numérique (raspberry, écran de PC, carte wiring Pi, ...)     
+2) Faire fonctionner tout ce matériel numérique sur table     
+3) Sur une table faire fonctionner l'éclairage et voir le résultat en mettant la caméra et le plexiglas non déocupé par desssus     
+4) Fabriquer la boîte et découpez le pléxiglas      
+5) Intégrer le numérique dans la boîte    
 
 
 ### 3. Photos prises
