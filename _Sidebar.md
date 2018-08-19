@@ -5,7 +5,7 @@
 
 
 
-[Numérique](https://github.com/aek31/Photobooth/wiki/Num%C3%A9rique)
+[Tutorial numérique](https://github.com/aek31/Photobooth/wiki/Num%C3%A9rique)
 1. Eléments nécessaires
 1. Installation Raspberry Pi
 1. Installation Pi Camera
