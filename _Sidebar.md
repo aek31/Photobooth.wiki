@@ -17,6 +17,9 @@
 1. Récupération des photos
 
 [Câblage électrique](https://github.com/aek31/Photobooth/wiki/C%C3%A2blage-%C3%A9lectrique)
+1. Schéma électrique
+1. Conseils de câblage
+
 
 [Fabrication Eclairage](https://github.com/aek31/Photobooth/wiki/Fabrication-%C3%A9clairage)
 
