@@ -1,9 +1,9 @@
 [Présentation](https://github.com/aek31/Photobooth/wiki/Pr%C3%A9sentation)
 1. Caractérrises
 1. Mes conseils
-1. Photos pseils
+1. Photos 
 
-[Album photos](https://github.com/aek31/Photobooth/wiki/Album_photos)
+
 
 
 [Tutorial numérique](https://github.com/aek31/Photobooth/wiki/Tutorial-num%C3%A9rique)
