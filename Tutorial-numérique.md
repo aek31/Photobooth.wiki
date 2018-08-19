@@ -94,6 +94,14 @@ text = "Chic Guinguette Chic - 30 ans"
 ```
 * Remplacez "Chic Guinguette Chic -  30 ans" par le texte que vous voulez, par exemple "Mariage Clémentine et Patrick"
 
+* Pour modifier le cadre vert en quatre parties au moment de la prise de la photo trouvez la partie suivante :
+```
+#haut gauche
+pygame.draw.rect(screen, (62, 246, 19), pygame.Rect(0, 0, 300, 5))
+pygame.draw.rect(screen, (62, 246, 19), pygame.Rect(0, 0, 5, 300))
+```
+A vous de modifier les différentes valeurs pour les adapter à la résolution de votre écran !
+
 * Pour adapter votre clé USB veuillez trouver les deux parties suivantes
 
 ```
