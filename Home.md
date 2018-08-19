@@ -2,6 +2,10 @@ Wiki du photobooth
 
 * Dire que les photos en plus grands sont disponibles ici, à mettre dans toutes les pages
 
+* Dans le logiciel photobooth.py:
+- ajouter modif barres vertes
+- ajouter modification de la résolution selon l'écran, mettre liens intéressants qui l'explique aussi
+
 A vérifier :
 * witty pi 2 indique broche 11 utilisée, et le programmme aussi avec le raspberry, normal ? Modifier le schéma électrique et le tutorial partie numérique en conséquence
 * rajouter clé USB sur le schéma électrique
