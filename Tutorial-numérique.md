@@ -87,6 +87,13 @@ pi@raspberrypi $ nano photobooth.py
 > Faites un Ctrl+Shift⨥V dans le terminal => le code est copié
 > Faite un Ctrl+X puis tapez sur "O" ou "Y" => votre fichier est crée
 ```
+* Pour modifier la résolution de votre écran trouvez la partie suivante :
+```
+ camera.resolution = (1640,922)
+```
+Adaptez la résolution à la résolution de votre écran, faites plusieurs essais !
+Aidez-vous de ce site internet pour bien comprendre (https://picamera.readthedocs.io/en/release-1.12/fov.html)
+
 * Pour modifier le texe au moment de la prise de la photo trouvez la partie suivante :
 ```
 #OVERLAY CAPTIONS AS TEXT
