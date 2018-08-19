@@ -21,13 +21,7 @@ Vous voulez faire votre propre photobooth, ce wiki est fait pour vous !
 * Personnalisation du texte affiché quand la photo est prise (ex : Chic Guinguette Chic -  30 ans), ce texte ne sera pas visible dans les photos finales  
 
 
-### 2. Photos prises
-Voici des photos prises lors de deux mariages et un anniversaire avec le photobooth.
-
-
-
-
-### 3. Mes conseils 
+### 2. Mes conseils 
 
 * Attention au choix de l'écran. Plus l'écran sera grand et lourd plus votre photobooth sera lourd et imposant afin de maintenir l'écran.
 
@@ -38,7 +32,11 @@ Voici des photos prises lors de deux mariages et un anniversaire avec le photobo
 #### 2. Faire fonctionner tout ce matériel numérique sur table     
 #### 3. Sur une table faire fonctionner l'éclairage et voir le résultat en mettant la caméra et le plexiglas non déocupé par desssus     
 #### 4. Fabriquer la boîte et découpez le pléxiglas      
-#### 5. Intégrer le numérique dans la boîte     
+#### 5. Intégrer le numérique dans la boîte    
+
+
+### 3. Photos prises
+Voici des photos prises lors de deux mariages et un anniversaire avec le photobooth. 
 
 
 
