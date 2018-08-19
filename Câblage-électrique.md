@@ -1,6 +1,6 @@
-Voir le schéma électrique :+1: 
+Voici le schéma électrique du photobooth : 
 
-<img src="https://github.com/aek31/Photobooth/blob/master/Ressources/schema1.png" alt="drawing" height="250px"/> 
+<img src="https://github.com/aek31/Photobooth/blob/master/Ressources/schema1.png" alt="drawing" height="500px"/> 
 
 ### Partie secteur (partie dangereuse !)
 * Mettre photo vue de dessus avec capôt boîte de dérivation ouverte
