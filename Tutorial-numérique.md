@@ -135,7 +135,7 @@ img = pygame.image.load(os.path.join('/media/pi/cle_photos/Photobooth/',variable
  * Normalement tout fonctionne :-)
 
 
-8. Autostart
+### 8. Autostart
 * Ouvrir un terminal pour créer le fichier suivant :
 ```
 pi@raspberrypi ~ $ sudo nano /etc/xdg/autostart/autostart_photobooth.desktop
@@ -156,11 +156,11 @@ Name[en_US]= photobooth.py
 * Eteignez et rallumez le raspberry avec votre bouton, le programme photobooth se lancera automatiquement à chaque démarrage
 
 
-9. Récupération des photos
+### 9. Récupération des photos
 * La clé étant en format ext4 il faudra un PC linux pour lire les photos
 * La lecture en ext4 depuis Windows ou Mac n'est pas possible de façon native il faudra d'abord installer un outil adéquat 
 
-10. Modification du texte affiché
+### 10. Modification du texte affiché
 Voici comment modifié le texte affiché juste après le "3, 2, 1" :
 1) Brancher un clavier et une souris à un des ports USB du raspberry pi
 2) Allumer le photobooth
