@@ -44,7 +44,11 @@ En extérieur de nuit avec uniquement éclairage intégré au photobooth :
 <img src="https://github.com/aek31/Photobooth/blob/master/Photos/19Aug18_00:47:28.jpg" alt="drawing" height="250px"/> 
 
 En intérieur dans une salle sombre avec éclairage intégré au photobooth : 
-
+<img src="https://github.com/aek31/Photobooth/blob/master/Photos/27May18_02_26_21.jpg" alt="drawing" height="250px"/> 
+<img src="https://github.com/aek31/Photobooth/blob/master/Photos/26May18_23_36_37.jpg" alt="drawing" height="250px"/> 
+<img src="https://github.com/aek31/Photobooth/blob/master/Photos/27May18_01_38_54.jpg" alt="drawing" height="250px"/> 
+<img src="https://github.com/aek31/Photobooth/blob/master/Photos/27May18_02_35_29.jpg" alt="drawing" height="250px"/> 
+<img src="https://github.com/aek31/Photobooth/blob/master/Photos/08Jul18_01:11:10.jpg" alt="drawing" height="250px"/> 
 
   
 
