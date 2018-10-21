@@ -16,6 +16,7 @@
 1. Logiciel Photobooth.py
 1. Autostart
 1. Récupération des photos
+1. Modification du texte affiché
 
 [Câblage électrique](https://github.com/aek31/Photobooth/wiki/C%C3%A2blage-%C3%A9lectrique)
 1. Schéma électrique
