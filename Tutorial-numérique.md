@@ -160,4 +160,12 @@ Name[en_US]= photobooth.py
 * La clé étant en format ext4 il faudra un PC linux pour lire les photos
 * La lecture en ext4 depuis Windows ou Mac n'est pas possible de façon native il faudra d'abord installer un outil adéquat 
 
-###  (trouver ici un tutorial et le tester et le mettre ici)
+10. Modification du texte affiché
+Voici comment modifié le texte affiché juste après le "3, 2, 1" :
+1) Brancher un clavier et une souris à un des ports USB du raspberry pi
+2) Allumer le photobooth
+3) Quand l'image de la caméra s'affiche taper sur la lettre 'q' du clavier, le script se ferme et on a accès au bureau du raspberry pi
+4) Modifier le programme .py et remplacer le texte affiché par un nouveau texte (exemple : anniversaire de Julien)
+
+
+
