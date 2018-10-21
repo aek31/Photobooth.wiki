@@ -35,8 +35,18 @@ Vous voulez faire votre propre photobooth, ce wiki est fait pour vous !
 
 
 ### 3. Photos prises
-Voici des photos prises lors de deux mariages et un anniversaire avec le photobooth. 
+Voici des photos prises lors de deux mariages et un anniversaire avec le photobooth.
 
+En extérieur avec la lumière de jour : 
+<img src="https://github.com/aek31/Photobooth/blob/master/Photos/18Aug18_18:58:03.jpg" alt="drawing" height="250px"/> 
+
+
+En extérieur de nuit avec uniquement éclairage intégré au photobooth 👍 
+
+
+
+
+En intérieur dans une salle sombre avec éclairage intégré au photobooth : 
 
 
   
