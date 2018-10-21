@@ -19,6 +19,7 @@ Vous voulez faire votre propre photobooth, ce wiki est fait pour vous !
 [liens photos](https://github.com/aek31/Photobooth/tree/master/Photos)  
 * Fonctionne dans une pièce très sombre comme une salle de danse, pas besoin d'éclairage externe    
 * Personnalisation du texte affiché quand la photo est prise (ex : Chic Guinguette Chic -  30 ans), ce texte ne sera pas visible dans les photos finales  
+* chaque photo est enregistrée avec l'heure de la prise de vue (exemple : 08Jul18_01:11:10.jpg), c'est pratique quand on veut savoir à quelle moment de la journée a été prise la photo !
 
 
 ### 2. Mes conseils 
