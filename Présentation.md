@@ -15,8 +15,7 @@ Vous voulez faire votre propre photobooth, ce wiki est fait pour vous !
 * Taille et poids
 * Monobloc : juste un câble secteur à brancher et tout fonctionne !    
 * On récupère les photos en récupérant la clé USB dans le photobooth     
-* Bonne qualité des photos, voir ici des photos prises en mariage et en anniversaire : 
-[liens photos](https://github.com/aek31/Photobooth/tree/master/Photos)  
+* Bonne qualité des photos (1640 × 922 pixels), voir ci-dessous des photos prises avec le photobooth. 
 * Fonctionne dans une pièce très sombre comme une salle de danse, pas besoin d'éclairage externe    
 * Personnalisation du texte affiché quand la photo est prise (ex : Chic Guinguette Chic -  30 ans), ce texte ne sera pas visible dans les photos finales  
 * chaque photo est enregistrée avec l'heure de la prise de vue (exemple : 08Jul18_01:11:10.jpg), c'est pratique quand on veut savoir à quelle moment de la journée a été prise la photo !
@@ -36,7 +35,7 @@ Vous voulez faire votre propre photobooth, ce wiki est fait pour vous !
 
 
 ### 3. Photos prises
-Voici des photos prises lors de deux mariages et un anniversaire avec le photobooth.
+Voici des photos prises lors de deux mariages et un anniversaire avec le photobooth (chaque photo fait 1640 × 922 pixels et environ 1,2 Mo).
 
 En extérieur avec la lumière de jour sans éclairage : 
 <img src="https://github.com/aek31/Photobooth/blob/master/Photos/18Aug18_18:58:03.jpg" alt="drawing" height="250px"/> 
