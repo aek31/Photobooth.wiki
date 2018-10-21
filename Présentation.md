@@ -12,7 +12,7 @@ Vous voulez faire votre propre photobooth, ce wiki est fait pour vous !
 
 
 ### 1. Caractéristiques
-* Taille et poids
+* Taille et poids :
 * Monobloc : juste un câble secteur à brancher et tout fonctionne !    
 * On récupère les photos en récupérant la clé USB dans le photobooth     
 * Bonne qualité des photos (1640 × 922 pixels), voir ci-dessous des photos prises avec le photobooth. 
