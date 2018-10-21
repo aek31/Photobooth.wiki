@@ -34,7 +34,7 @@ Vous voulez faire votre propre photobooth, ce wiki est fait pour vous !
 5) Intégrer le numérique dans la boîte    
 
 
-### 3. Photos prises
+### 3. Exemples de photos prises
 Voici des photos prises lors de deux mariages et un anniversaire avec le photobooth (chaque photo fait 1640 × 922 pixels et environ 1,2 Mo).
 
 En extérieur avec la lumière de jour sans éclairage : 
