@@ -40,11 +40,8 @@ Voici des photos prises lors de deux mariages et un anniversaire avec le photobo
 En extérieur avec la lumière de jour : 
 <img src="https://github.com/aek31/Photobooth/blob/master/Photos/18Aug18_18:58:03.jpg" alt="drawing" height="250px"/> 
 
-
-En extérieur de nuit avec uniquement éclairage intégré au photobooth 👍 
-
-
-
+En extérieur de nuit avec uniquement éclairage intégré au photobooth : 
+<img src="https://github.com/aek31/Photobooth/blob/master/Photos/19Aug18_00:47:28.jpg" alt="drawing" height="250px"/> 
 
 En intérieur dans une salle sombre avec éclairage intégré au photobooth : 
 
