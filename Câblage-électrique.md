@@ -1,6 +1,6 @@
 ### 1. Schéma électrique du photobooth : 
 
-<img src="https://github.com/aek31/Photobooth/blob/master/Ressources/schema_entier.png" alt="drawing" height="600px"/> 
+<img src="https://github.com/aek31/Photobooth/blob/master/Ressources/schema3.png" alt="drawing" height="600px"/> 
 
 
 ### 2. Conseils de câblage :
