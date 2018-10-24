@@ -43,7 +43,8 @@ sudo apt-get upgrade
 
 ### 5. Installation carte Witty Pi
 * plugger la carte Witty Pi sur la carte Raspberry Pi
-<img src="https://github.com/aek31/Photobooth/blob/master/Photos/ittypi2_1.jpg" alt="drawing" height="200px"/> 
+
+<img src="https://github.com/aek31/Photobooth/blob/master/Photos/wittypi2_1.jpg" alt="drawing" height="200px"/> 
 
 * mettre la pile CR2032 sur la carte Witty Pi
 * laisser tous les cavaliers dans la position d'origine
