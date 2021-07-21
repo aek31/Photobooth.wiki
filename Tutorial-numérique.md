@@ -163,6 +163,24 @@ Name[en_US]= photobooth.py
 * La clé étant en format ext4 il faudra un PC linux pour lire les photos
 * La lecture en ext4 depuis Windows ou Mac n'est pas possible de façon native il faudra d'abord installer un outil adéquat 
 
+Nouveau accès SSH depuis MAC OS X:
+Raspberry pi
+1) autoriser ssh
+2) connexion wifi
+3) terminal : hostname -I pour voir l'adresse IP
+
+
+Mac 
+1) connexion wifi
+2) vérifier connexion ssh :
+sudo ssh pi@192.168.1.48
+
+D'abord mot de passe Mac puis mot de passe raspberry pi
+3) Copie photos raspberry sur mac os x
+sudo scp pi@192.168.1.48:/media/pi/cle_photos/Photobooth/* /Users/Thomas/Desktop/
+
+
+
 ### 10. Modification du texte affiché
 Voici comment modifié le texte affiché juste après le "3, 2, 1" :
 1) Brancher un clavier et une souris aux ports USB du raspberry pi
