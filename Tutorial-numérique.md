@@ -186,8 +186,8 @@ Voici comment modifié le texte affiché juste après le "3, 2, 1" :
 1) Brancher un clavier et une souris aux ports USB du raspberry pi
 2) Allumer le photobooth
 3) Quand l'image de la caméra s'affiche taper sur la lettre 'q' du clavier, le script se ferme et on a accès au bureau du raspberry pi
-4) Modifier le programme photobooth.py et remplacer le texte affiché par un nouveau texte (exemple : anniversaire de Julien)
+4) Modifier le programme photobooth.py (home/Projets/Scripts/final/photobooth_v3.py) et remplacer le texte affiché par un nouveau texte (exemple : anniversaire de Julien).
 5) Enregistrer le fichier photobooth.py, éteignez le photobooth puis rallumez le. Maintenant après le "1" vous verrez le nouveau texte :-)
 
-
+Pour lancer le script depuis le terminal pour des essais tapez sudo python photobooth_v3.py
 
